@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.20.0-aio.3 - 2026-11-29
+
+### Dependency Updates
+
+- Update base images (#55)
+
 ## 1.20.0-aio.2 - 2026-11-28
 
 ### Build
